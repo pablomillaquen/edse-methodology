@@ -22,17 +22,23 @@
 
 [What is the goal of this research?]
 
-#### Design Questions
+#### Execution Questions
+
+*Rule: These questions arise during execution, not during design.
+They ask "What happened?" not "What should we do?"*
 
 | ID | Question |
 |----|----------|
-| DQ-XXX.1 | [What must we decide during implementation?] |
+| EQ-XXX.1 | [What happened when we tried?] |
 
-#### Hypotheses
+#### Expected Outcomes
 
-| ID | Hypothesis |
-|----|------------|
-| H1 | [What do we believe before execution?] |
+*Rule: Expected Outcomes derive from the Decision, not from free-form
+hypotheses. They describe what the Decision expects to happen.*
+
+| ID | Derived From | Expected Outcome |
+|----|--------------|------------------|
+| EO-XXX.1 | DEC-XXX.1 | [What the Decision expects] |
 
 #### Execution
 
@@ -44,11 +50,28 @@
 |----|-------------|
 | OBS-XXX.1 | [What was observed during execution?] |
 
+#### Evidence
+
+| ID | Type | Description | Location |
+|----|------|-------------|----------|
+| EV-XXX.1 | [code/test] | [What was produced] | [Where] |
+
 #### Findings
 
-| ID | Finding | Source |
-|----|---------|--------|
-| F-XXX.1 | [What do observations mean?] | OBS-XXX.1 |
+*Rule: Each Finding must include Evidence, Interpretation, and Confidence.*
+
+| ID | Finding | Evidence | Interpretation | Confidence |
+|----|---------|----------|----------------|------------|
+| F-XXX.1 | [Interpretation] | EV-XXX.1 | [Why this matters] | [High/Medium/Low] |
+
+#### Expected Outcomes Verification
+
+*Rule: Each Expected Outcome must be explicitly verified against Evidence.
+This completes the scientific experiment cycle.*
+
+| Expected Outcome | Status | Evidence |
+| ---------------- | ------ | -------- |
+| EO-XXX.1 | [Confirmed / Refuted / Partial] | [Which Evidence supports this] |
 
 #### Impact Analysis
 
@@ -67,12 +90,6 @@
 | ID | Decision | Justification |
 |----|----------|---------------|
 | DEC-XXX.1 | [New decision] | [Why?] |
-
-#### Evidence
-
-| Type | Description | Location |
-|------|-------------|----------|
-| [code/migration/test] | [What was produced] | [Where] |
 
 #### Conclusion
 

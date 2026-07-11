@@ -66,19 +66,23 @@ that Implementation SPECs will execute.
 - Execution Evidence (commits, tests, logs)
 
 **Key Sections**:
-- Work Packages (with Execution Research)
-- Design Questions (per Work Package)
-- Hypotheses (per Work Package)
+- Work Packages (engineering experiments)
+- Execution Questions (what happened when we tried?)
+- Expected Outcomes (derived from Decisions)
 - Execution (what was done)
-- Observations (what was seen)
-- Findings (what was discovered)
+- Observations (objective descriptions)
+- Evidence (code, tests, logs)
+- Findings (interpretation with Evidence, Interpretation, Confidence)
+- Expected Outcomes Verification (Confirmed/Refuted/Partial per Outcome)
+- Impact Analysis (Minor vs Major assessment)
 - Design Refinements (if design changed)
 - Decisions (if new decisions needed)
-- Evidence (code, tests, logs)
 - Conclusion (what was learned)
 
-**Rule**: Execution Findings may trigger Architecture Adjustments
-through the Impact Analysis Gate.
+**Rule**: Each Work Package is an engineering experiment.
+Expected Outcomes derive from Decisions. Findings must verify
+Expected Outcomes explicitly. This completes the scientific
+experiment cycle.
 
 **Example**: SIGES SPEC-032 (Architecture Hardening Implementation)
 
