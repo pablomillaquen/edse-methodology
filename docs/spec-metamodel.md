@@ -90,22 +90,24 @@ experiment cycle.
 
 ### Validation
 
-**Purpose**: Verify that implementation produces sufficient evidence.
+**Purpose**: Establish which claims are supported by existing evidence.
 
-**Consumes**: Software (from Implementation SPECs)
+**Consumes**: Evidence (from Implementation SPECs)
 
 **Produces**:
-- Validated Evidence (verified findings)
-- Knowledge (specific understanding of implementation behavior)
+- Validated Claims (assertions confirmed by evidence)
+- Validated Findings (confirmed knowledge)
 
 **Key Sections**:
-- Validation Packages (what to validate)
-- Evidence Assessment (is evidence sufficient?)
-- Validated Findings (confirmed findings)
-- Knowledge (what was validated)
+- Claims to Validate (assertions about the system)
+- Validation Protocols (laboratory protocols for evidence collection)
+- Evidence Sufficiency (is evidence sufficient to support the Claim?)
+- Validated Findings (confirmed knowledge, not new discoveries)
 
-**Rule**: Validation does not re-answer Design Questions.
-It verifies that the answers obtained during Implementation are correct.
+**Rule**: Validation does not create new evidence. It establishes which
+claims are supported by existing evidence. Evidence doesn't change —
+what changes is our degree of confidence in the assertions built on
+that evidence.
 
 **Example**: SIGES SPEC-033 (Architecture Hardening Validation)
 
