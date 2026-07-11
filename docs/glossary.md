@@ -2,14 +2,33 @@
 
 ## Glossary
 
-EDSE defines five fundamental concepts. Understanding these concepts
+EDSE defines six fundamental concepts. Understanding these concepts
 is essential to applying the methodology correctly.
+
+---
+
+## Expectation
+
+**Definition**: A question or hypothesis that initiates the knowledge
+transformation cycle.
+
+Expectation is the origin of every cycle. It can be:
+- A Design Question (what must we decide?)
+- A Research Question (what do we need to discover?)
+- A Hypothesis (what do we believe?)
+
+Expectation does not come from Reality. It comes from the need
+to make a decision or understand something.
+
+```
+Expectation → Reality → Observation → Evidence → Finding → Knowledge → Decision → Implementation → New Reality
+```
 
 ---
 
 ## Reality
 
-**Definition**: The origin of all knowledge.
+**Definition**: The current state of the system and its context.
 
 Reality includes:
 - Source code and configuration
@@ -90,14 +109,32 @@ Structure:
 
 ---
 
-## Relationships
+## The Complete Cycle
 
 ```
-Reality → Finding → Knowledge → Decision → Implementation → Evidence → Finding
+Expectation
+        ↓
+Reality
+        ↓
+Observation
+        ↓
+Evidence
+        ↓
+Finding
+        ↓
+Knowledge
+        ↓
+Decision
+        ↓
+Implementation
+        ↓
+New Reality
+        ↓
+...
 ```
 
-This is a cycle, not a line. Each element transforms into the next,
-and the cycle repeats continuously.
+This cycle is continuous. Each implementation creates New Reality,
+which triggers new Expectations.
 
 ---
 
@@ -106,9 +143,10 @@ and the cycle repeats continuously.
 > **Evidence is the mechanism. Knowledge is the asset.
 > Decisions are the driver. Software is the vehicle.**
 
+- Expectation initiates the cycle
 - Evidence exists to justify Knowledge
 - Knowledge exists to justify Decisions
 - Decisions exist to guide Software evolution
-- Software exists to serve users
+- Software creates New Reality
 
 Knowledge is at the center.
