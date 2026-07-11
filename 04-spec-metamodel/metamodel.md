@@ -1,0 +1,143 @@
+# SPEC Metamodel
+
+## Overview
+
+The SPEC Metamodel defines what each SPEC type consumes and produces.
+It establishes traceability between SPEC types and ensures consistent
+application of the methodology.
+
+---
+
+## SPEC Types
+
+### Assessment
+
+**Purpose**: Discover the current state of the product.
+
+**Consumes**: Reality
+
+**Produces**:
+- Findings (what was discovered)
+- Knowledge (broad understanding of the product)
+
+**Key Sections**:
+- Research Questions (what are we trying to discover?)
+- Observations (what did we see?)
+- Findings (what do observations mean?)
+- Knowledge (what did we learn?)
+
+**Example**: SIGES SPEC-030 (Capability-Based Governance Assessment)
+
+---
+
+### Architecture
+
+**Purpose**: Consume Knowledge to produce Decisions.
+
+**Consumes**: Knowledge (from Assessment or previous SPECs)
+
+**Produces**:
+- Design Decisions (with reasoning chain)
+- Design Refinements (with evidence links)
+
+**Key Sections**:
+- Design Questions (what must we decide?)
+- Architectural Principles (what rules govern decisions?)
+- Architecture Decisions (Evidence → Alternatives → Decision → Consequences)
+- Design Refinements (Original → Refinement → Evidence → Rationale)
+- Knowledge Baseline Connection (what findings does this consume?)
+
+**Rule**: Architecture SPECs do not produce code. They produce Decisions
+that Implementation SPECs will execute.
+
+**Example**: SIGES SPEC-031 (Architecture Hardening Design)
+
+---
+
+### Implementation
+
+**Purpose**: Execute Decisions to produce software and knowledge.
+
+**Consumes**: Design Decisions (from Architecture SPECs)
+
+**Produces**:
+- Software (code, migrations, configurations)
+- Execution Findings (discoveries during implementation)
+- Execution Evidence (commits, tests, logs)
+
+**Key Sections**:
+- Work Packages (with Execution Research)
+- Design Questions (per Work Package)
+- Hypotheses (per Work Package)
+- Execution (what was done)
+- Observations (what was seen)
+- Findings (what was discovered)
+- Design Refinements (if design changed)
+- Decisions (if new decisions needed)
+- Evidence (code, tests, logs)
+- Conclusion (what was learned)
+
+**Rule**: Execution Findings may trigger Architecture Adjustments
+through the Impact Analysis Gate.
+
+**Example**: SIGES SPEC-032 (Architecture Hardening Implementation)
+
+---
+
+### Validation
+
+**Purpose**: Verify that implementation produces sufficient evidence.
+
+**Consumes**: Software (from Implementation SPECs)
+
+**Produces**:
+- Validated Evidence (verified findings)
+- Knowledge (specific understanding of implementation behavior)
+
+**Key Sections**:
+- Validation Packages (what to validate)
+- Evidence Assessment (is evidence sufficient?)
+- Validated Findings (confirmed findings)
+- Knowledge (what was validated)
+
+**Rule**: Validation does not re-answer Design Questions.
+It verifies that the answers obtained during Implementation are correct.
+
+**Example**: SIGES SPEC-033 (Architecture Hardening Validation)
+
+---
+
+### Knowledge Update
+
+**Purpose**: Compare current state against baseline and update knowledge.
+
+**Consumes**: Validated Evidence (from Validation SPECs)
+
+**Produces**:
+- Updated Knowledge Baseline
+- Progress measurement
+- New findings (if any)
+
+**Key Sections**:
+- Capability Re-evaluation
+- Progress Measurement
+- New Findings
+- Updated Baseline
+
+**Rule**: The baseline is a frozen snapshot, not an automatic update.
+It may record "No changes from previous baseline."
+
+**Example**: SIGES SPEC-064 (Knowledge Baseline Reassessment)
+
+---
+
+## Traceability
+
+| From | To | Via |
+|------|-----|-----|
+| Assessment Finding | Architecture Decision | Design Question |
+| Architecture Decision | Implementation Work Package | Work Package Scope |
+| Execution Finding (Minor) | Design Refinement | Impact Analysis |
+| Execution Finding (Major) | Architecture Adjustment | ADR Update |
+| Validation Finding | Knowledge Update | Baseline Comparison |
+| Knowledge Update | Next Assessment | Baseline Freeze |
